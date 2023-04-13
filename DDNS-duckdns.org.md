@@ -6,7 +6,7 @@
 
 ### .env
 
-```
+```envrc
 ### GLOBAL VARIABLES ###
 
 # The fully-qualified domain name for Bitwarden - what address do you want Bitwarden accessible?
@@ -27,7 +27,7 @@ DOMAIN=<sub-domain>.duckdns.org
 
 - NOTE: might need to `sudo chown -R <user>:<user> ddns` first
 
-```
+```conf
 daemon=300
 syslog=yes
 verbose=yes
