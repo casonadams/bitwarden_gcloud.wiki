@@ -25,7 +25,7 @@ DOMAIN=<sub-domain>.duckdns.org
 
 ### ddclient.conf
 
-- NOTE: might need to `sudo chown -R <user>:<user>  ddns first`
+- NOTE: might need to `sudo chown -R <user>:<user> ddns` first
 
 ```
 daemon=300
