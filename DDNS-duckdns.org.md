@@ -17,7 +17,7 @@ DOMAIN=<sub-domain>.duckdns.org
 # PGID=
 ```
 
-Update `ddclient.conf` might need to `sudo chown -R <user>:<user>  ddns first`
+### Update `ddclient.conf` might need to `sudo chown -R <user>:<user>  ddns first`
 
 ```
 daemon=300
